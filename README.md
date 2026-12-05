@@ -39,10 +39,52 @@
 ![](https://raw.githubusercontent.com/AlanLang/AlanLang/master/assets/github-contribution-grid-snake.svg)  
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C103%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C105%20hrs%2018%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-402%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-404%20hrs%2054%20mins-blue?style=flat)
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+TypeScript               5 hrs 54 mins       █████████░░░░░░░░░░░░░░░░   35.41 % 
+Other                    3 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
+Markdown                 2 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.55 % 
+Java                     1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+Text                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+
+🔥 Editors: 
+Claude Code              15 hrs 54 mins      ████████████████████████░   95.28 % 
+VS Code                  47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
+
+💻 Operating System: 
+Mac                      16 hrs 41 mins      █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 16 hrs 20 mins (97.84%)
+
+✍️ 8,524 lines written by AI, 1 lines written by hand (99.99% AI-written)
+
+🔤 8,516,838 Input Tokens, 1,853,876 Output Tokens
+
+💵 $204.17 Estimated AI Cost This Week
+
+🧠 55 AI Sessions, 220 AI Prompts
+
+Opus                     9,167 lines         █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.99% of written lines came from AI
+📚 Verbose Prompter — average 3,845 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.04% of changed lines were hand-edited
+```
 
 
- Last Updated on 03/12/2026 19:50:10 UTC
+ Last Updated on 05/12/2026 01:13:18 UTC
 <!--END_SECTION:waka-->
