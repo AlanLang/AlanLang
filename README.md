@@ -49,43 +49,44 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               7 hrs 27 mins       ███████████░░░░░░░░░░░░░░   45.05 % 
-Markdown                 3 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   23.23 % 
-Other                    2 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
-Text                     1 hr 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Java                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+TypeScript               5 hrs 43 mins       █████████░░░░░░░░░░░░░░░░   34.70 % 
+Markdown                 4 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   24.60 % 
+Other                    3 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   19.62 % 
+Text                     1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 % 
+HTML                     51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
 
 🔥 Editors: 
-Claude Code              15 hrs 43 mins      ████████████████████████░   95.01 % 
-VS Code                  49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
+Claude Code              14 hrs 49 mins      ██████████████████████░░░   89.91 % 
+Antigravity CLI          55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+VS Code                  43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
 
 💻 Operating System: 
-Mac                      16 hrs 33 mins      █████████████████████████   100.00 % 
+Mac                      16 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 56 mins (96.3%)
+⏱ AI Coding Time: 15 hrs 58 mins (96.92%)
 
-✍️ 4,663 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 6,204 lines written by AI, 2 lines written by hand (99.97% AI-written)
 
-🔤 8,177,196 Input Tokens, 1,845,332 Output Tokens
+🔤 7,876,761 Input Tokens, 1,716,079 Output Tokens
 
-💵 $192.95 Estimated AI Cost This Week
+💵 $163.73 Estimated AI Cost This Week
 
-🧠 53 AI Sessions, 229 AI Prompts
+🧠 63 AI Sessions, 237 AI Prompts
 
-Opus                     4,841 lines         █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     6,421 lines         █████████████████████████   100.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 6,844 characters per prompt
+🤖 AI-Driven — 99.97% of written lines came from AI
+📚 Verbose Prompter — average 7,437 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.02% of changed lines were hand-edited
+🚀 High AI Trust — 0.08% of changed lines were hand-edited
 ```
 
 
- Last Updated on 14/12/2026 08:08:14 UTC
+ Last Updated on 15/12/2026 14:18:04 UTC
 <!--END_SECTION:waka-->
