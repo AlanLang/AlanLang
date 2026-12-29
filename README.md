@@ -39,9 +39,9 @@
 ![](https://raw.githubusercontent.com/AlanLang/AlanLang/master/assets/github-contribution-grid-snake.svg)  
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C138%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C139%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-448%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-449%20hrs%2019%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -49,42 +49,42 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               3 hrs 1 min         ████████░░░░░░░░░░░░░░░░░   33.74 % 
-Java                     1 hr 22 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
-Other                    1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-Text                     56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
-Markdown                 50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
+TypeScript               2 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   34.83 % 
+Text                     56 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
+JavaScript               36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+Other                    33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
+Markdown                 32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 44 mins       ████████████████████████░   97.43 % 
-VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+Claude Code              5 hrs 44 mins       ████████████████████████░   97.48 % 
+VS Code                  8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
 
 💻 Operating System: 
-Mac                      8 hrs 58 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 53 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 45 mins (97.48%)
+⏱ AI Coding Time: 5 hrs 44 mins (97.53%)
 
-✍️ 4,824 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,646 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 13,373,759 Input Tokens, 1,198,768 Output Tokens
+🔤 9,809,226 Input Tokens, 861,051 Output Tokens
 
-💵 $116.85 Estimated AI Cost This Week
+💵 $81.77 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 160 AI Prompts
+🧠 11 AI Sessions, 89 AI Prompts
 
-Opus                     5,370 lines         █████████████████████████   100.00 % 
+Opus                     4,114 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,602 characters per prompt
+📄 Detailed Prompter — average 1,313 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 02:02:32 UTC
+ Last Updated on 29/12/2026 23:52:38 UTC
 <!--END_SECTION:waka-->
